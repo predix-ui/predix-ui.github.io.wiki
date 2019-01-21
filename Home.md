@@ -21,7 +21,7 @@ Both subdomains use Netlify for static hosting.
 
 * **I've made a change to a design system component, but the demo on predix-ui.com hasn't updated. How do I update it?**
 
-While Netlify will automatically deploy changes on this repository, it doesn't currently listen for changes on PDS component repos. To perform a build manually, navigate to [Predix UI deploys](https://app.netlify.com/sites/predix-ui/deploys), click 'Trigger Deploy' then 'Clear cache and deploy site'. 
+While Netlify will automatically deploy changes on this repository, it doesn't currently listen for changes on PDS component repos. To perform a build manually, navigate to [Predix UI deploys](https://app.netlify.com/sites/predix-ui/deploys), click 'Trigger Deploy' then 'Deploy site'. 
 
 Note that predix-ui.com build downloads the currently released version of each component. You make sure your change has been released (ie. version incremented, tag created and release added) before you redeploy predix-ui.com. Updating the component's `master` branch is not enough.
 
